@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Cómo Calcular el ROI de tu Programa de Inducción de Personal',
   description: 'Aprende a justificar financieramente tu proceso de onboarding. Fórmulas de costo de rotación, análisis costo-beneficio y business case para el CFO.',
-  alternates: { canonical: 'https://integratalento.com/blog/roi-induccion-personal/' },
+  alternates: { canonical: 'https://guiaonboarding.com/blog/roi-induccion-personal/' },
 };
 
 export default function RoiInduccionPersonal() {

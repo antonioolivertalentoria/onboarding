@@ -1,7 +1,7 @@
 export const dynamic = 'force-static';
 
 export default async function sitemap() {
-  const baseUrl = 'https://integratalento.com';
+  const baseUrl = 'https://guiaonboarding.com';
 
   const routes = [
     '',

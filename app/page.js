@@ -6,7 +6,7 @@ import ExpertCallout from './components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding de Personal en México — La Guía y Portal Definitivo de Inducción',
   description: 'Descubre el portal de recursos de onboarding #1 en México. Herramientas gratuitas, plantillas, calculadoras, guías especializadas y soporte metodológico para RRHH.',
-  alternates: { canonical: 'https://integratalento.com/' },
+  alternates: { canonical: 'https://guiaonboarding.com/' },
 };
 
 export default function Home() {

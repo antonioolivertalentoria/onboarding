@@ -3,7 +3,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 
 export const metadata = {
-  metadataBase: new URL('https://integratalento.com'),
+  metadataBase: new URL('https://guiaonboarding.com'),
   title: {
     default: 'IntegraTalento — Guía Estratégica de Onboarding e Inducción de Personal en México',
     template: '%s | IntegraTalento',
@@ -14,7 +14,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_MX',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     siteName: 'IntegraTalento',
     title: 'IntegraTalento — Guía Estratégica de Onboarding de Personal',
     description: 'Transforma la bienvenida de tus nuevos colaboradores en una ventaja competitiva. Incluye herramientas interactivas.',
@@ -25,8 +25,8 @@ export const metadata = {
     description: 'La guía técnica y estratégica de inducción y onboarding en México.',
   },
   alternates: {
-    canonical: 'https://integratalento.com',
-    languages: { 'es-MX': 'https://integratalento.com' },
+    canonical: 'https://guiaonboarding.com',
+    languages: { 'es-MX': 'https://guiaonboarding.com' },
   },
   robots: { index: true, follow: true },
 };
@@ -36,7 +36,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'IntegraTalento',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     description: 'Guía técnica y estratégica de onboarding e inducción de personal en México',
     areaServed: { '@type': 'Country', name: 'México', sameAs: 'https://en.wikipedia.org/wiki/Mexico' },
   };
@@ -45,7 +45,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'IntegraTalento',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     inLanguage: 'es-MX',
   };
 
@@ -54,7 +54,7 @@ export default function RootLayout({ children }) {
       <head>
         <meta name="geo.region" content="MX" />
         <meta name="geo.placename" content="México" />
-        <link rel="alternate" hrefLang="es-MX" href="https://integratalento.com" />
+        <link rel="alternate" hrefLang="es-MX" href="https://guiaonboarding.com" />
         <script 
           type="application/ld+json" 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} 

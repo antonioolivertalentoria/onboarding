@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Bases Psicológicas del Onboarding — Psicología Organizacional y Socialización',
   description: 'Explora cómo la psicología del trabajo y las teorías de socialización organizacional fundamentan un proceso de onboarding de personal exitoso. Evita la sobrecarga cognitiva y mitiga el estrés laboral.',
-  alternates: { canonical: 'https://integratalento.com/psicologia-organizacional/' },
+  alternates: { canonical: 'https://guiaonboarding.com/psicologia-organizacional/' },
 };
 
 export default function PsicologiaOrganizacional() {

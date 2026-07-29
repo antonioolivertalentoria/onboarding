@@ -8,7 +8,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Plantilla de Correo de Bienvenida — Generar Correo de Inducción',
   description: 'Genera gratis plantillas de correo de bienvenida profesionales y personalizadas para nuevos ingresos. Elige tonos formales, cálidos o dinámicos.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/plantilla-correo-bienvenida/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/plantilla-correo-bienvenida/' },
 };
 
 export default function PlantillaCorreoPage() {

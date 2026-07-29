@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Diferencia entre Inducción y Onboarding — Guía Comparativa de Integración',
   description: '¿Conoces la verdadera diferencia entre inducción de personal y onboarding estratégico? Analizamos duración, objetivos, impacto financiero y normativo NOM-035.',
-  alternates: { canonical: 'https://integratalento.com/blog/diferencia-induccion-onboarding/' },
+  alternates: { canonical: 'https://guiaonboarding.com/blog/diferencia-induccion-onboarding/' },
 };
 
 export default function DiferenciaInduccionOnboarding() {

@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Pre-Onboarding: Guía de Preparación Logística y Bienvenida de RRHH',
   description: 'Aprende a estructurar un proceso de pre-onboarding exitoso. Reduce la ansiedad del nuevo colaborador, gestiona la logística de TI y optimiza el ingreso antes del primer día.',
-  alternates: { canonical: 'https://integratalento.com/etapas/pre-onboarding/' },
+  alternates: { canonical: 'https://guiaonboarding.com/etapas/pre-onboarding/' },
 };
 
 export default function PreOnboardingPage() {

@@ -8,7 +8,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Generador de Manual de Inducción de Personal — Estructurar Manual',
   description: 'Diseña gratis el índice y la estructura de tu manual de inducción o bienvenida de personal con nuestro generador interactivo.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/generador-manual-induccion/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/generador-manual-induccion/' },
 };
 
 export default function GeneradorManualPage() {

@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Modalidades de Onboarding: Presencial, Híbrido y Digital',
   description: 'Compara las modalidades de onboarding de personal en México. Diseña flujos de integración presenciales, remotos, híbridos y digitales de alto impacto.',
-  alternates: { canonical: 'https://integratalento.com/modalidades/' },
+  alternates: { canonical: 'https://guiaonboarding.com/modalidades/' },
 };
 
 export default function ModalidadesHub() {

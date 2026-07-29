@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Cómo Acelerar la Productividad del Nuevo Ingreso | Talentoría',
   description: 'Descubre cómo acortar la curva de aprendizaje de tu personal e incrementar la productividad inicial. Estrategias de inducción técnica y KPIs en México.',
-  alternates: { canonical: 'https://integratalento.com/objetivos/acelerar-productividad/' },
+  alternates: { canonical: 'https://guiaonboarding.com/objetivos/acelerar-productividad/' },
 };
 
 export default function AcelerarProductividad() {

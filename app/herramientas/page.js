@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Herramientas de Onboarding de Personal — Calculadoras y Generadores de RRHH',
   description: 'Accede a nuestro set de 10 herramientas interactivas gratuitas para optimizar tu onboarding de personal. Calculadoras de rotación, generadores de planes y más.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/' },
 };
 
 export default function HerramientasHub() {

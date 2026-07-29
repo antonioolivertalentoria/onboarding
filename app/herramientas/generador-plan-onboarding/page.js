@@ -8,7 +8,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Generador de Plan de Onboarding — Crear Hoja de Ruta de Inducción',
   description: 'Usa nuestra herramienta gratuita interactiva para generar planes de onboarding personalizados de 30 a 90 días. Ideal para esquemas remotos, híbridos y presenciales.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/generador-plan-onboarding/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/generador-plan-onboarding/' },
 };
 
 export default function GeneradorPlanPage() {

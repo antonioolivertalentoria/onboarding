@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Blog de Onboarding y Recursos Humanos — Biblioteca de Inducción de Personal',
   description: 'Explora nuestra biblioteca especializada en onboarding de personal, retención de talento, marcos regulatorios NOM-035 y tendencias en capital humano en México.',
-  alternates: { canonical: 'https://integratalento.com/blog/' },
+  alternates: { canonical: 'https://guiaonboarding.com/blog/' },
 };
 
 export default function BlogHub() {

@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Cultura Organizacional e Integración de Personal | Talentoría',
   description: 'Guía metodológica para la inmersión cultural de nuevos colaboradores en México. Fomenta el sentido de pertenencia, valores y el clima laboral positivo.',
-  alternates: { canonical: 'https://integratalento.com/objetivos/cultura-organizacional/' },
+  alternates: { canonical: 'https://guiaonboarding.com/objetivos/cultura-organizacional/' },
 };
 
 export default function CulturaOrganizacional() {

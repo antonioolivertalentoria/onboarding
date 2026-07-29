@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding en el Sector Financiero y Bancario | Talentoría',
   description: 'Guía metodológica de inducción para instituciones financieras, bancos y Fintechs en México. Asegura el cumplimiento CNBV, PLD y ciberseguridad desde el día uno.',
-  alternates: { canonical: 'https://integratalento.com/industrias/financiero/' },
+  alternates: { canonical: 'https://guiaonboarding.com/industrias/financiero/' },
 };
 
 export default function IndustriaFinanciero() {

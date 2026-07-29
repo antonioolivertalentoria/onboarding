@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding Híbrido: Balance entre Integración Física y Digital',
   description: 'Descubre cómo diseñar un programa de onboarding híbrido de alto impacto. Combina la calidez presencial del primer día con la flexibilidad del autoaprendizaje en casa.',
-  alternates: { canonical: 'https://integratalento.com/modalidades/onboarding-hibrido/' },
+  alternates: { canonical: 'https://guiaonboarding.com/modalidades/onboarding-hibrido/' },
 };
 
 export default function OnboardingHibridoPage() {

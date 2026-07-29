@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Inducción al Puesto: Plan de Capacitación Técnica del Talento',
   description: 'Aprende a estructurar un programa de inducción al puesto técnico altamente efectivo. Reduce el tiempo de la curva de aprendizaje, define KPIs y cumple con la LFT.',
-  alternates: { canonical: 'https://integratalento.com/etapas/induccion-al-puesto/' },
+  alternates: { canonical: 'https://guiaonboarding.com/etapas/induccion-al-puesto/' },
 };
 
 export default function InduccionAlPuestoPage() {
