@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Onboarding en Sector Retail y Consumo Masivo | Talentoría',
   description: 'Guía práctica para el onboarding masivo de personal de primera línea y empleados en tiendas en México. Combate la rotación y eleva las ventas desde el día uno.',
   alternates: { canonical: 'https://guiaonboarding.com/industrias/retail/' },
+  openGraph: { url: 'https://guiaonboarding.com/industrias/retail/' },
 };
 
 export default function IndustriaRetail() {

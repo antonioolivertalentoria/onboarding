@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Onboarding Remoto: Guía de Integración a Distancia de Personal',
   description: 'Aprende a estructurar un onboarding remoto exitoso. Descubre cómo coordinar el envío de equipos a domicilio, implementar un LMS interactivo y cumplir con la NOM-037.',
   alternates: { canonical: 'https://guiaonboarding.com/modalidades/onboarding-remoto/' },
+  openGraph: { url: 'https://guiaonboarding.com/modalidades/onboarding-remoto/' },
 };
 
 export default function OnboardingRemotoPage() {

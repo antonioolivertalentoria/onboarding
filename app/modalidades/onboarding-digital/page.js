@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Onboarding Digital: Automatización e Inducción Interactiva de RRHH',
   description: 'Descubre cómo automatizar tu proceso de bienvenida mediante plataformas de onboarding digital. Optimiza firmas electrónicas, LMS interactivas y cumple con la NOM-151.',
   alternates: { canonical: 'https://guiaonboarding.com/modalidades/onboarding-digital/' },
+  openGraph: { url: 'https://guiaonboarding.com/modalidades/onboarding-digital/' },
 };
 
 export default function OnboardingDigitalPage() {

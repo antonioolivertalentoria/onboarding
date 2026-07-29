@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Diagnóstico de Experiencia de Empleado (EX) — Test de Onboarding',
   description: 'Evalúa gratis la calidad de la Experiencia del Empleado (EX) durante el ciclo de integración en tu organización con nuestra app interactiva de diagnóstico.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/diagnostico-experiencia-empleado/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/diagnostico-experiencia-empleado/' },
 };
 
 export default function DiagnosticoExPage() {

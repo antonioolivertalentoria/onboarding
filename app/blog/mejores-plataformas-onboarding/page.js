@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Las 6 Mejores Plataformas de Onboarding Digital del Mercado',
   description: 'Comparamos detalladamente los mejores softwares de onboarding e inducción de personal. Analizamos precios, pros, contras e integraciones en México.',
   alternates: { canonical: 'https://guiaonboarding.com/blog/mejores-plataformas-onboarding/' },
+  openGraph: { url: 'https://guiaonboarding.com/blog/mejores-plataformas-onboarding/' },
 };
 
 export default function MejoresPlataformasOnboarding() {

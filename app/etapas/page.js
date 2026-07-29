@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Etapas del Onboarding Estratégico: Guía y Fases de Inducción',
   description: 'Descubre las 6 etapas críticas del onboarding de personal. Desde el pre-onboarding hasta la evaluación de los 90 días y el offboarding estratégico en México.',
   alternates: { canonical: 'https://guiaonboarding.com/etapas/' },
+  openGraph: { url: 'https://guiaonboarding.com/etapas/' },
 };
 
 export default function EtapasHub() {

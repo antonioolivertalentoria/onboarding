@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Buddy Program: Guía de Mentoría y Acompañamiento en Onboarding',
   description: 'Descubre cómo implementar un Buddy Program estratégico. Aprende a seleccionar mentores entre pares, definir responsabilidades y acelerar la socialización organizacional.',
   alternates: { canonical: 'https://guiaonboarding.com/etapas/buddy-program/' },
+  openGraph: { url: 'https://guiaonboarding.com/etapas/buddy-program/' },
 };
 
 export default function BuddyProgramPage() {

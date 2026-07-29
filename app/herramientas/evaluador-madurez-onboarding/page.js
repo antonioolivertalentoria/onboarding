@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Evaluador de Madurez de Onboarding — Test de RRHH Gratis',
   description: 'Mide gratis el nivel de madurez estratégica del proceso de inducción y onboarding de tu empresa con este test dinámico e interactivo de 5 preguntas.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/evaluador-madurez-onboarding/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/evaluador-madurez-onboarding/' },
 };
 
 export default function EvaluadorMadurezPage() {

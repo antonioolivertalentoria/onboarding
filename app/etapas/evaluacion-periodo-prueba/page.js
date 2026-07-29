@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Evaluación del Periodo de Prueba: Plan de Onboarding de 90 Días',
   description: 'Guía técnica para estructurar la evaluación del periodo de prueba laboral de 90 días en México. Incluye plantillas del plan 30-60-90 días y marco de la LFT.',
   alternates: { canonical: 'https://guiaonboarding.com/etapas/evaluacion-periodo-prueba/' },
+  openGraph: { url: 'https://guiaonboarding.com/etapas/evaluacion-periodo-prueba/' },
 };
 
 export default function PeriodoPruebaPage() {

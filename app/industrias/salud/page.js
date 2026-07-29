@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Onboarding en el Sector Salud y Hospitalario | Talentoría',
   description: 'Guía metodológica de inducción para personal médico, enfermería y clínico en México. Garantiza el cumplimiento de COFEPRIS, bioseguridad y NOM-004-SSA3.',
   alternates: { canonical: 'https://guiaonboarding.com/industrias/salud/' },
+  openGraph: { url: 'https://guiaonboarding.com/industrias/salud/' },
 };
 
 export default function IndustriaSalud() {

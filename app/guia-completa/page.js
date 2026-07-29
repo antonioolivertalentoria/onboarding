@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Guía Completa de Onboarding Empresarial — Metodología de Integración de Talento',
   description: 'Descubre la metodología definitiva para estructurar un proceso de onboarding de personal estratégico. Reduce la rotación temprana, cumple con la NOM-035 y eleva la productividad desde el primer día.',
   alternates: { canonical: 'https://guiaonboarding.com/guia-completa/' },
+  openGraph: { url: 'https://guiaonboarding.com/guia-completa/' },
 };
 
 export default function GuiaCompleta() {

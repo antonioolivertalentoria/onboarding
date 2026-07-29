@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Calculadora de Costo de Rotación de Personal — Calcular Fuga Financiera',
   description: 'Calcula gratis el impacto económico y el costo financiero de la rotación temprana de personal en tu organización con nuestra calculadora interactiva.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/calculadora-costo-rotacion/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/calculadora-costo-rotacion/' },
 };
 
 export default function CalculadoraRotacionPage() {

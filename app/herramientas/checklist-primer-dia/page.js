@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Checklist del Primer Día Laboral — Lista de Tareas de Bienvenida',
   description: 'Crea, edita y descarga gratis tu checklist del primer día laboral para nuevos colaboradores. Personalizable para modalidades presencial, remota o híbrida.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/checklist-primer-dia/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/checklist-primer-dia/' },
 };
 
 export default function ChecklistPage() {

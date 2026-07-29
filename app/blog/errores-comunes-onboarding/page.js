@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Los 10 Errores más Comunes en el Onboarding de Personal',
   description: 'Descubre los 10 errores más comunes que cometen las empresas en el onboarding de personal y aprende cómo resolverlos de forma metodológica para retener el talento.',
   alternates: { canonical: 'https://guiaonboarding.com/blog/errores-comunes-onboarding/' },
+  openGraph: { url: 'https://guiaonboarding.com/blog/errores-comunes-onboarding/' },
 };
 
 export default function ErroresComunesOnboarding() {

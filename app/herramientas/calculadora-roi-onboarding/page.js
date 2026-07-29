@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Calculadora de ROI de Onboarding de Personal — Justificar Presupuesto',
   description: 'Calcula gratis el retorno de inversión (ROI) financiero de profesionalizar tu programa de onboarding con nuestro simulador interactivo para RRHH.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/calculadora-roi-onboarding/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/calculadora-roi-onboarding/' },
 };
 
 export default function CalculadoraRoiPage() {

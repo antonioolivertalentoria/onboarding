@@ -9,6 +9,7 @@ export const metadata = {
   title: 'Selector de Buddy Ideal — Emparejar Mentores de Inducción',
   description: 'Usa gratis nuestro selector dinámico de Buddy (mentor guía) para emparejar a tus nuevos colaboradores con mentores internos basados en compatibilidad y perfil.',
   alternates: { canonical: 'https://guiaonboarding.com/herramientas/selector-buddy-ideal/' },
+  openGraph: { url: 'https://guiaonboarding.com/herramientas/selector-buddy-ideal/' },
 };
 
 export default function SelectorBuddyPage() {

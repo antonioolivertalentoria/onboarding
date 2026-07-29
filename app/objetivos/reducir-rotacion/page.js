@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Cómo Reducir la Rotación de Personal con Onboarding | Talentoría',
   description: 'Guía estratégica para disminuir la rotación temprana durante los primeros 90 días de contratación. Calcula los costos y optimiza tu retención en México.',
   alternates: { canonical: 'https://guiaonboarding.com/objetivos/reducir-rotacion/' },
+  openGraph: { url: 'https://guiaonboarding.com/objetivos/reducir-rotacion/' },
 };
 
 export default function ReducirRotacion() {

@@ -8,6 +8,7 @@ export const metadata = {
   title: 'Employer Branding y Onboarding de Alto Nivel | Talentoría',
   description: 'Descubre cómo diseñar una experiencia de bienvenida premium para fortalecer tu marca empleadora en México. Convierte a tus nuevos ingresos en embajadores.',
   alternates: { canonical: 'https://guiaonboarding.com/objetivos/employer-branding/' },
+  openGraph: { url: 'https://guiaonboarding.com/objetivos/employer-branding/' },
 };
 
 export default function EmployerBranding() {
