@@ -5,7 +5,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 import ExpertCallout from '../../components/ExpertCallout';
 
 export const metadata = {
-  title: 'Cómo Acelerar la Productividad del Nuevo Ingreso | Talentoría',
+  title: 'Cómo Acelerar la Productividad del Nuevo Ingreso',
   description: 'Descubre cómo acortar la curva de aprendizaje de tu personal e incrementar la productividad inicial. Estrategias de inducción técnica y KPIs en México.',
   alternates: { canonical: 'https://guiaonboarding.com/objetivos/acelerar-productividad/' },
   openGraph: { url: 'https://guiaonboarding.com/objetivos/acelerar-productividad/' },

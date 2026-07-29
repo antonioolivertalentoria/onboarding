@@ -5,7 +5,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 import ExpertCallout from '../../components/ExpertCallout';
 
 export const metadata = {
-  title: 'Onboarding en el Sector Salud y Hospitalario | Talentoría',
+  title: 'Onboarding en el Sector Salud y Hospitalario',
   description: 'Guía metodológica de inducción para personal médico, enfermería y clínico en México. Garantiza el cumplimiento de COFEPRIS, bioseguridad y NOM-004-SSA3.',
   alternates: { canonical: 'https://guiaonboarding.com/industrias/salud/' },
   openGraph: { url: 'https://guiaonboarding.com/industrias/salud/' },

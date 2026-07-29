@@ -3,7 +3,7 @@ import Breadcrumbs from '../../components/Breadcrumbs';
 import RelatedLinks from '../../components/RelatedLinks';
 
 export const metadata = {
-  title: 'Aviso de Privacidad Integral | Talentoría',
+  title: 'Aviso de Privacidad Integral',
   description: 'Consulta nuestro Aviso de Privacidad Integral conforme a la LFPDPPP. Conoce cómo protegemos y tratamos tus datos personales en México.',
   alternates: { canonical: 'https://guiaonboarding.com/legal/aviso-privacidad/' },
   openGraph: { url: 'https://guiaonboarding.com/legal/aviso-privacidad/' },

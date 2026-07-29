@@ -5,7 +5,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 import ExpertCallout from '../../components/ExpertCallout';
 
 export const metadata = {
-  title: 'Onboarding Operativo en Manufactura y Sector Industrial | Talentoría',
+  title: 'Onboarding Operativo en Manufactura y Sector Industrial',
   description: 'Estrategia metodológica de inducción para operarios de producción y personal de planta en México. Prioriza la seguridad laboral, reduce accidentes y mitiga la rotación.',
   alternates: { canonical: 'https://guiaonboarding.com/industrias/manufactura/' },
   openGraph: { url: 'https://guiaonboarding.com/industrias/manufactura/' },

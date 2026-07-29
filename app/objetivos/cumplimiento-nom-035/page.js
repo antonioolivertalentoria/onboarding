@@ -5,7 +5,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 import ExpertCallout from '../../components/ExpertCallout';
 
 export const metadata = {
-  title: 'Cumplimiento de la NOM-035 con Onboarding | Talentoría',
+  title: 'Cumplimiento de la NOM-035 con Onboarding',
   description: 'Guía metodológica para alinear tu proceso de inducción de personal con la NOM-035-STPS-2018. Evita multas de la STPS y promueve la salud mental en México.',
   alternates: { canonical: 'https://guiaonboarding.com/objetivos/cumplimiento-nom-035/' },
   openGraph: { url: 'https://guiaonboarding.com/objetivos/cumplimiento-nom-035/' },
