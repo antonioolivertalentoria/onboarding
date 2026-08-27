@@ -1,9 +1,12 @@
 import './globals.css';
+import Script from 'next/script';
 import Header from './components/Header';
 import Footer from './components/Footer';
 
+const GA_ID = 'G-W2XE9674VF';
+
 export const metadata = {
-  metadataBase: new URL('https://integratalento.com'),
+  metadataBase: new URL('https://guiaonboarding.com'),
   title: {
     default: 'IntegraTalento — Guía Estratégica de Onboarding e Inducción de Personal en México',
     template: '%s | IntegraTalento',
@@ -14,7 +17,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_MX',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     siteName: 'IntegraTalento',
     title: 'IntegraTalento — Guía Estratégica de Onboarding de Personal',
     description: 'Transforma la bienvenida de tus nuevos colaboradores en una ventaja competitiva. Incluye herramientas interactivas.',
@@ -25,10 +28,11 @@ export const metadata = {
     description: 'La guía técnica y estratégica de inducción y onboarding en México.',
   },
   alternates: {
-    canonical: 'https://integratalento.com',
-    languages: { 'es-MX': 'https://integratalento.com' },
+    canonical: 'https://guiaonboarding.com',
+    languages: { 'es-MX': 'https://guiaonboarding.com' },
   },
   robots: { index: true, follow: true },
+  verification: { google: '4AlazgM8RkvfHb67eaOgpRqDDwXzoBX3-BVMiayZsrI' },
 };
 
 export default function RootLayout({ children }) {
@@ -36,7 +40,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'IntegraTalento',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     description: 'Guía técnica y estratégica de onboarding e inducción de personal en México',
     areaServed: { '@type': 'Country', name: 'México', sameAs: 'https://en.wikipedia.org/wiki/Mexico' },
   };
@@ -45,7 +49,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'IntegraTalento',
-    url: 'https://integratalento.com',
+    url: 'https://guiaonboarding.com',
     inLanguage: 'es-MX',
   };
 
@@ -54,17 +58,24 @@ export default function RootLayout({ children }) {
       <head>
         <meta name="geo.region" content="MX" />
         <meta name="geo.placename" content="México" />
-        <link rel="alternate" hrefLang="es-MX" href="https://integratalento.com" />
-        <script 
-          type="application/ld+json" 
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} 
+        <link rel="alternate" hrefLang="es-MX" href="https://guiaonboarding.com" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
         />
-        <script 
-          type="application/ld+json" 
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSchema) }} 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSchema) }}
         />
       </head>
       <body>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
         <Header />
         <main>{children}</main>
         <Footer />
