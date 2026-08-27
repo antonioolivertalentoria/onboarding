@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding de Personal en Tecnología: Integración de Desarrolladores | Talentoría',
   description: 'Guía metodológica para el onboarding técnico de desarrolladores de software e ingenieros en México. Reduce la rotación y acelera la curva de aprendizaje en TI.',
-  alternates: { canonical: 'https://integratalento.com/industrias/tecnologia/' },
+  alternates: { canonical: 'https://guiaonboarding.com/industrias/tecnologia/' },
 };
 
 export default function IndustriaTecnologia() {

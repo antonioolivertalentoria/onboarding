@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding Estratégico para la Generación Z — Fidelización de Talento Joven',
   description: 'Descubre cómo adaptar el onboarding de tu empresa a las necesidades de la Generación Z. Estrategias de gamificación, salud mental y tecnología móvil.',
-  alternates: { canonical: 'https://integratalento.com/blog/onboarding-generacion-z/' },
+  alternates: { canonical: 'https://guiaonboarding.com/blog/onboarding-generacion-z/' },
 };
 
 export default function OnboardingGeneracionZ() {

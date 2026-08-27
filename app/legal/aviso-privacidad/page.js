@@ -5,7 +5,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Aviso de Privacidad Integral | Talentoría',
   description: 'Consulta nuestro Aviso de Privacidad Integral conforme a la LFPDPPP. Conoce cómo protegemos y tratamos tus datos personales en México.',
-  alternates: { canonical: 'https://integratalento.com/legal/aviso-privacidad/' },
+  alternates: { canonical: 'https://guiaonboarding.com/legal/aviso-privacidad/' },
 };
 
 export default function AvisoPrivacidad() {
@@ -48,7 +48,7 @@ export default function AvisoPrivacidad() {
             </p>
 
             <p>
-              El presente <strong>Aviso de Privacidad Integral</strong> (en lo sucesivo, el "Aviso") se pone a disposición de todos los usuarios, clientes, candidatos, colaboradores y visitantes (en adelante, el "Titular" o los "Titulares") del portal de recursos informativos de onboarding <strong>https://integratalento.com</strong> (en adelante, el "Portal"), el cual es operado con el respaldo metodológico de <strong>Talentoría</strong> (en lo sucesivo, el "Responsable").
+              El presente <strong>Aviso de Privacidad Integral</strong> (en lo sucesivo, el "Aviso") se pone a disposición de todos los usuarios, clientes, candidatos, colaboradores y visitantes (en adelante, el "Titular" o los "Titulares") del portal de recursos informativos de onboarding <strong>https://guiaonboarding.com</strong> (en adelante, el "Portal"), el cual es operado con el respaldo metodológico de <strong>Talentoría</strong> (en lo sucesivo, el "Responsable").
             </p>
             <p>
               El Responsable señala como domicilio legal para oír y recibir todo tipo de notificaciones relacionadas con este Aviso el ubicado en la Ciudad de México, República Mexicana. Nos comprometemos de manera formal a que el tratamiento de sus datos personales se realice con estricto apego a los principios de licitud, consentimiento, información, calidad, finalidad, lealtad, proporcionalidad y responsabilidad consagrados en la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong>, su Reglamento y los Lineamientos del Aviso de Privacidad vigentes en México.

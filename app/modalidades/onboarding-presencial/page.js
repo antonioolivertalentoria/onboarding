@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding Presencial: Guía de Inducción de Personal en Sitio',
   description: 'Aprende a estructurar un onboarding presencial de alto impacto. Ideal para industrias de manufactura, retail, logística y salud en México. Asegura la NOM-019.',
-  alternates: { canonical: 'https://integratalento.com/modalidades/onboarding-presencial/' },
+  alternates: { canonical: 'https://guiaonboarding.com/modalidades/onboarding-presencial/' },
 };
 
 export default function OnboardingPresencialPage() {

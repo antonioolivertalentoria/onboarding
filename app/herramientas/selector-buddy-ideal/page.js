@@ -8,7 +8,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Selector de Buddy Ideal — Emparejar Mentores de Inducción',
   description: 'Usa gratis nuestro selector dinámico de Buddy (mentor guía) para emparejar a tus nuevos colaboradores con mentores internos basados en compatibilidad y perfil.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/selector-buddy-ideal/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/selector-buddy-ideal/' },
 };
 
 export default function SelectorBuddyPage() {

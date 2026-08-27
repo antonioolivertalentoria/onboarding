@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Onboarding Especializado por Sector Industrial | Talentoría',
   description: 'Guía y marcos metodológicos de inducción adaptados a los sectores de tecnología, manufactura, retail, financiero y salud en México. Reduce la rotación con onboarding vertical.',
-  alternates: { canonical: 'https://integratalento.com/industrias/' },
+  alternates: { canonical: 'https://guiaonboarding.com/industrias/' },
 };
 
 export default function IndustriasHub() {

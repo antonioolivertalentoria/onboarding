@@ -8,7 +8,7 @@ import RelatedLinks from '../../components/RelatedLinks';
 export const metadata = {
   title: 'Test de Clima de Bienvenida — Termómetro de Inducción RRHH',
   description: 'Evalúa gratis el clima de bienvenida de tus nuevos colaboradores tras su primera semana laboral con nuestro test interactivo de clima inicial.',
-  alternates: { canonical: 'https://integratalento.com/herramientas/test-clima-bienvenida/' },
+  alternates: { canonical: 'https://guiaonboarding.com/herramientas/test-clima-bienvenida/' },
 };
 
 export default function TestClimaPage() {

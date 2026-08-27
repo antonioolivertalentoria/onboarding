@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Cómo Automatizar el Onboarding sin Perder la Calidez Humana',
   description: 'Descubre el balance perfecto entre automatización digital e interacción humana en la inducción de personal. Guía para optimizar procesos en México.',
-  alternates: { canonical: 'https://integratalento.com/blog/automatizar-onboarding/' },
+  alternates: { canonical: 'https://guiaonboarding.com/blog/automatizar-onboarding/' },
 };
 
 export default function AutomatizarOnboarding() {

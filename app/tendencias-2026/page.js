@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Tendencias de Onboarding e Inducción de Personal 2026 — Innovación en RRHH',
   description: 'Descubre las tendencias tecnológicas y metodológicas que están revolucionando la inducción de personal hacia el año 2026. Inteligencia Artificial, gamificación y onboarding híbrido.',
-  alternates: { canonical: 'https://integratalento.com/tendencias-2026/' },
+  alternates: { canonical: 'https://guiaonboarding.com/tendencias-2026/' },
 };
 
 export default function Tendencias2026() {

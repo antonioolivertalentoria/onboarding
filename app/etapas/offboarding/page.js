@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Offboarding Estratégico: Guía de Desvinculación de Personal',
   description: 'Aprende a estructurar un proceso de offboarding profesional y respetuoso en México. Protege tu marca empleadora, realiza entrevistas de salida efectivas y cumple con la LFT.',
-  alternates: { canonical: 'https://integratalento.com/etapas/offboarding/' },
+  alternates: { canonical: 'https://guiaonboarding.com/etapas/offboarding/' },
 };
 
 export default function OffboardingPage() {

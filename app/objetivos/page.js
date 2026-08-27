@@ -7,7 +7,7 @@ import ExpertCallout from '../components/ExpertCallout';
 export const metadata = {
   title: 'Alineación de Objetivos Estratégicos del Onboarding | Talentoría',
   description: 'Conoce cómo estructurar el onboarding de personal para alcanzar objetivos de negocio clave: reducir la rotación temprana, elevar la productividad, cumplir la NOM-035 y fidelizar talento.',
-  alternates: { canonical: 'https://integratalento.com/objetivos/' },
+  alternates: { canonical: 'https://guiaonboarding.com/objetivos/' },
 };
 
 export default function ObjetivosHub() {

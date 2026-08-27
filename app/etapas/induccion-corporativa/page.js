@@ -7,7 +7,7 @@ import ExpertCallout from '../../components/ExpertCallout';
 export const metadata = {
   title: 'Inducción Corporativa: Bienvenida Cultural e Integración Organizacional',
   description: 'Descubre cómo diseñar un programa de inducción corporativa cultural altamente efectivo. Alinea al nuevo talento con la misión, visión, valores y políticas de la NOM-035.',
-  alternates: { canonical: 'https://integratalento.com/etapas/induccion-corporativa/' },
+  alternates: { canonical: 'https://guiaonboarding.com/etapas/induccion-corporativa/' },
 };
 
 export default function InduccionCorporativaPage() {
